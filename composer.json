@@ -2,8 +2,8 @@
     "name": "tcdev/convertkit",
     "description": "An API wrapper for ConvertKit",
     "require": {
-        "php": ">=5.3.3",
-        "guzzlehttp/guzzle": "^6.0"
+        "php": "^7.4 || ^8.0 || ^8.1 || ^8.2 || ^8.3 || ^8.4",
+        "guzzlehttp/guzzle": "^6.5 || ^7.0"
     },
     "license": "GPL-2.0+",
     "authors": [
